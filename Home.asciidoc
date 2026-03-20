@@ -25,5 +25,8 @@ We exemplify a possible implementation of IdM on Arweave, indicating all the nec
 
 `}`
 
-
 ***
+> * Issue and store DIDs
+
+*** 
+Create DIDs. Each entity creates a DID document containing the corresponding public key. An example of a DID document in JSON format follows.
